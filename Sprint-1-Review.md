@@ -30,7 +30,7 @@ Recognising the value in Smart Commits (e.g. to trace/understand the work done f
 **[ACTION/Hector]** - Share an example of such a git hook<br>
 **[ACTION/SystemTeam]** - Consider whether use of git hooks is useful
 
-- Lack of managed Kubernetes infrastructure<br>
+- **Lack of managed Kubernetes infrastructure**<br>
 Recognition that k8s is complex to setup (and use), but currently the DIAS do not provide this managed solution.<br>
 Cesare mention a CREODIAS recipe that may be useful - links:
   - https://creodias.eu/knowledgebase
