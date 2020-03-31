@@ -27,7 +27,6 @@ General concensus around the following principles:
 
 - **Remembering to use _Smart Commits_**<br>
 Recognising the value in Smart Commits (e.g. to trace/understand the work done for a story), and also the fact that its easy to forget - then we all resolve to 'try harder' to remember. Additionally, Hector mentioned that git hooks can be used, but with the concern that it may be too invasive for developers.<br>
-<br>
 **[ACTION/Hector]** - Share an example of such a git hook<br>
 **[ACTION/SystemTeam]** - Consider whether use of git hooks is useful
 
