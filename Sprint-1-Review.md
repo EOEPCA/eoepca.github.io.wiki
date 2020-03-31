@@ -14,7 +14,7 @@ _Wasn't discussed but occured to me during the demo_
 
 ## Retrospective Outcomes
 
-*See also file 'Sprint #01 Retrospective.pdf'*
+*See also [PDF summary of Retrospective](Sprint-1-Retrospective.pdf)*
 
 - **How to handle 'ad-hoc' authoring of documentation**<br>
 General concensus around the following principles:
