@@ -7,6 +7,10 @@
 
 *See also [PDF summary of Retrospective](Sprint-2-Retrospective.pdf)*
 
+Link <a href="Sprint-2-Retrospective.pdf">to PDF</a> there.
+
+Link <a href="Sprint-2-Retrospective.pdf" target="_blank">to PDF</a> there.
+
 Summary of main discussion points...
 
 ### Short 1-week Sprint
