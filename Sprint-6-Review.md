@@ -24,6 +24,7 @@
     * can use a dedicated container in the pod to run the kubectl proxy
   * use DNS in argo.json
     * maybe pass as variables from the terraform scripts
+  * use of PVC for argo (cinder dynamic provisioning)
 * Update the acceptance tests robot scripts for end-to-end tests
   * plus include some error cases as required
 * Formalise the release - tag BBs, perform clean acceptance run etc. (see not-done stories)
