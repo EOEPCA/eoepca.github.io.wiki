@@ -11,6 +11,7 @@
   * use DNS in argo.json
 * Update the acceptance tests robot scripts for end-to-end tests
   * plus include some error cases as required
+* Formalise the release - tag BBs, perform clean acceptance run etc. (see not-done stories)
 
 ## Retrospective Outcomes
 
