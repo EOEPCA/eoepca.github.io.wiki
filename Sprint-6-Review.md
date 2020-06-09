@@ -5,7 +5,12 @@
 
 ## Work Outstanding for Release 0.1
 
-TBD
+* Resolve problems with staging environment on CREODIAS
+* Re-work ADES for full Kubernetes deployment and solve the 'process execute' problem
+  * use of kubectl proxy to access Kubernetes API from within the ADES pod
+  * use DNS in argo.json
+* Update the acceptance tests robot scripts for end-to-end tests
+  * plus include some error cases as required
 
 ## Retrospective Outcomes
 
