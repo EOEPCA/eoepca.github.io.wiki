@@ -29,6 +29,8 @@
   * plus include some error cases as required
 * Formalise the release - tag BBs, perform clean acceptance run etc. (see not-done stories)
 
+* Workspace (Resource Management) - mock with Nextcloud providing WebDAV endpoint for output files
+
 ## Retrospective Outcomes
 
 *See also [PDF summary of Retrospective](Sprint-6-Retrospective.pdf)*
