@@ -4,11 +4,26 @@
 9th June 2020
 
 ## Work Outstanding for Release 0.1
+* staging environment
+  * single node -> multi node
+    * add on installation setup
+    * persistent volumes for multi node (use of cinder)
+  * network policies
+    * permission problems remain
+    * oxauth cannot configure with certificates - request to nginx is blocked
+* consider local devs using more representative local k8s setup
+* PEP proxy not accepting chunks - support streamed responses
+
+* Logging from components can be improved - need system level approach
+  * What is the industry best practice ?
 
 * Resolve problems with staging environment on CREODIAS
-* Re-work ADES for full Kubernetes deployment and solve the 'process execute' problem
+* ADES execute not working in deployed configuration (ref. argo integration)
   * use of kubectl proxy to access Kubernetes API from within the ADES pod
+    * need credentials for this access
+    * can use a dedicated container in the pod to run the kubectl proxy
   * use DNS in argo.json
+    * maybe pass as variables from the terraform scripts
 * Update the acceptance tests robot scripts for end-to-end tests
   * plus include some error cases as required
 * Formalise the release - tag BBs, perform clean acceptance run etc. (see not-done stories)
