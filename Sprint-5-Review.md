@@ -3,6 +3,17 @@
 
 26th May 2020
 
+## Sprint #5 Goal
+
+To implement all features identified for Release 0.1 and to perform a pre-release system integration.
+
+## Achievements
+
+* Established PDP with baseline policies
+* User profile on-boarding flow
+* ADES input stage-in
+* Execution of CWL to Kubernetes via Argo
+
 ## Retrospective Outcomes
 
 *See also [PDF summary of Retrospective](Sprint-5-Retrospective.pdf)*
