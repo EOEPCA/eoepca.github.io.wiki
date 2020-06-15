@@ -3,6 +3,17 @@
 
 12th May 2020
 
+## Sprint #4 Goal
+
+To deploy/undeploy and execute processes via the WPS-T REST/JSON interface, and obtain the processing results. Add new user facing profile management options and a re-usable UMA authorization client.
+
+## Achievements
+
+* Reusable UMA client implementations
+* ADES WPS-T REST operations
+* OGC API Processes Get
+* CWL Parser
+
 ## Retrospective Outcomes
 
 *See also [PDF summary of Retrospective](Sprint-4-Retrospective.pdf)*
