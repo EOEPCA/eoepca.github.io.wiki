@@ -5,7 +5,7 @@
 
 ## Sprint #3 Goal
 
-User to athenticate and administer their profile, with session management. Deploy/undeploy applications to the ADES and the ability to submit and monitor the workflow to Argo.
+User to authenticate and administer their profile, with session management. Deploy/undeploy applications to the ADES and the ability to submit and monitor the workflow to Argo.
 
 ## Achievements
 
