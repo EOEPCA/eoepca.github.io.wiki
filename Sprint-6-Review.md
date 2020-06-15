@@ -3,6 +3,16 @@
 
 9th June 2020
 
+## Sprint #6 Goal
+
+To finalise and publish Release 0.1 by configuring all BB artefacts/documents, and integrating/testing on the cloud 'staging' environment.
+
+## Achievements
+
+* ADES results stage-out
+* Staging environment established on CREODIAS
+* Building block documentation updates in preparation for release 0.1
+
 ## Work Outstanding for Release 0.1
 * staging environment
   * single node -> multi node
