@@ -3,6 +3,16 @@
 
 31st March 2020
 
+## Sprint #1 Goal
+
+Establish development environments and skeleton building block pipelines.
+
+## Achievements
+
+* Setup of tooling for CI/CD pipelines
+* Establish initial User Management building blocks
+* Establish initial Processing & Chaining building blocks
+
 ## Demonstration
 
 Some actions resulting from demonstration discussions...
