@@ -3,6 +3,16 @@
 
 14th April 2020
 
+## Sprint #2 Goal
+
+User authentication with some GDPR compliance. Back-end ADES skeleton implementation and initial mock of Resource Management components.
+
+## Achievements
+
+* User authentication with some GDPR compliance
+* Back-end ADES skeleton implementation
+* Initial mock of Resource Management components
+
 ## Retrospective Outcomes
 
 *See also [PDF summary of Retrospective](Sprint-2-Retrospective.pdf)*
