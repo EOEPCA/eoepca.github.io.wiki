@@ -3,6 +3,16 @@
 
 28th April 2020
 
+## Sprint #3 Goal
+
+User to athenticate and administer their profile, with session management. Deploy/undeploy applications to the ADES and the ability to submit and monitor the workflow to Argo.
+
+## Achievements
+
+* User to authenticate and administer their profile, with session management.
+* Deploy/undeploy applications to the ADES
+* Ability to submit and monitor the workflow to Argo
+
 ## Retrospective Outcomes
 
 *See also [PDF summary of Retrospective](Sprint-3-Retrospective.pdf)*
