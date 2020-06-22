@@ -1,0 +1,20 @@
+# Sprint #7 Review Notes
+
+23rd June 2020
+
+## Sprint #7 Goal
+
+To finalise and publish Release 0.1 by configuring all BB artefacts/documents, and integrating/testing on the cloud 'staging' environment.
+
+## Achievements
+
+* Full ADES deployment with Argo (with terraform) - meaning 'execute' requests working
+* Solved PEP -> ADES streaming problems
+* Full test suite in robot framework
+* CREODIAS ???
+
+## Remaining integration issues
+
+* Few manual steps required - these need to be automated
+* Persistent Volumes ???
+
