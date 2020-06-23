@@ -11,11 +11,11 @@ To finalise and publish Release 0.1 by configuring all BB artefacts/documents, a
 * Full ADES deployment with Argo (with terraform) - meaning 'execute' requests working
 * Solved PEP -> ADES streaming problems
 * Full test suite in robot framework
-* CREODIAS ???
+* CREODIAS staging is ready waiting for final deployment
 
 ## Remaining integration issues
 
 * Captured in EOEPCA-122 (https://eoepca.atlassian.net/browse/EOEPCA-122)
 * Few manual steps required - these need to be automated
-* Persistent Volumes ???
+
 
