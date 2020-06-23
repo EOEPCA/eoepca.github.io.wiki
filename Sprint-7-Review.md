@@ -22,3 +22,6 @@ To finalise and publish Release 0.1 by configuring all BB artefacts/documents, a
 
 *See [PDF summary of Retrospective](Sprint-7-Retrospective.pdf)*
 
+## Sprint #8 Goal
+
+To finalise and publish Release 0.1. Propogation of the authenticated user’s context into the ADES.
