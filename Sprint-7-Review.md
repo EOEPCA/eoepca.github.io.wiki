@@ -18,4 +18,7 @@ To finalise and publish Release 0.1 by configuring all BB artefacts/documents, a
 * Captured in EOEPCA-122 (https://eoepca.atlassian.net/browse/EOEPCA-122)
 * Few manual steps required - these need to be automated
 
+## Retrospective Outcomes
+
+*See [PDF summary of Retrospective](Sprint-6-Retrospective.pdf)*
 
