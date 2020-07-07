@@ -6,16 +6,25 @@
 
 To finalise and publish Release 0.1. Propagation of the authenticated user’s context into the ADES.
 
-## Achievements
+## System Release Integration
 
-* Shared persistence using NFS
-* Simplified use of persistent volumes
-* TBD
+### Achievements
+* Automated creation of infrastructure (VMs/networks) on Creodias (Terraform) -> Issue #1
+* Automated creation of platform infrastructure on Creodias:
+  * Kubernetes cluster
+  * Shared persistence via dedicated NFS server
+* Automated deployment of EOEPCA system onto Kubernetes
+  * Solved building block dependency startup issues
+  * Simplified use of persistent volumes
+* Execution of automated acceptance test suite with some issues (running locally not on Creodias) -> Issues #2 and #3
 
-## Remaining integration issues
-
-* PEP engine
-* Load balancer on Creodias
+### Remaining integration issues
+1. Load balancer not working correctly on Creodias - this prevents successful deployment and execution of test suite
+1. Failure of LoginServiceInteraction test
+1. Test suite works best on first run, subsequent runs encounter errors
+   1. Test setup/teardown problem ?
+   1. Functional problem with some building blocks ?
+   1. To be investigated
 
 ## Retrospective Outcomes
 
