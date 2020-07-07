@@ -25,6 +25,19 @@ To finalise and publish Release 0.1. Propagation of the authenticated user’s c
 1. Test suite works best on first run, subsequent runs encounter errors
    1.Known problem with solution
 
+## Processing (ADES) doc updates
+
+* Master system ICD
+  * Need to elaborate flow of authorisation context through all interactions, e.g. stage-in/out
+  * See pull request
+* ADES design
+  * Good doc structure - align other BBs to this
+
+## Release 0.2 use case
+
+Should include flow of authorisation context through all interactions, e.g. ADES stage-in/out, and catalogue.
+Explore where to configure authorisation PDP vs BB (ADES)
+
 ## Retrospective Outcomes
 
 *See [PDF summary of Retrospective](Sprint-8-Retrospective.pdf)*
