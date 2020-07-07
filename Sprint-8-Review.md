@@ -21,10 +21,9 @@ To finalise and publish Release 0.1. Propagation of the authenticated user’s c
 ### Remaining integration issues
 1. Load balancer not working correctly on Creodias - this prevents successful deployment and execution of test suite
 1. Failure of LoginServiceInteraction test
+   1. Known problem with solution
 1. Test suite works best on first run, subsequent runs encounter errors
-   1. Test setup/teardown problem ?
-   1. Functional problem with some building blocks ?
-   1. To be investigated
+   1.Known problem with solution
 
 ## Retrospective Outcomes
 
