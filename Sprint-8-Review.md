@@ -44,4 +44,4 @@ Explore where to configure authorisation PDP vs BB (ADES)
 
 ## Sprint #9 Goal
 
-TBD
+ADES end-to-end stage-in/out and processing with authorised execution, with integration of Calrissian for job execution. Initial baseline version of PDP engine.
