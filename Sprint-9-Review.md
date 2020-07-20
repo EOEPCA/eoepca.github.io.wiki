@@ -2,9 +2,9 @@
 
 21st July 2020
 
-## Sprint #8 Goal
+## Sprint #9 Goal
 
-To finalise and publish Release 0.1. Propagation of the authenticated user’s context into the ADES.
+ADES end-to-end stage-in/out and processing with authorised execution, with integration of Calrissian for job execution. Initial baseline version of PDP engine.
 
 ## System Release Integration
 * Outstanding problems resolved:
