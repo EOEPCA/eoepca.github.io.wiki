@@ -10,7 +10,12 @@ ADES end-to-end stage-in/out and processing with authorised execution, with inte
 * Outstanding problems resolved:
   * Creodias Load Balancer issues
   * Test suite execution issues
+* 'Rancher Kubernetes Engine' (RKE) for Kubernetes cluster
+  * Easier deployment to VMs
+  * K8s Cluster can be instantiated (`rke up`) and destroyed (`rke remove`) easily
+* ingress-controller deployed at cluster-level (rather than by user management)
 * Release 0.1 tagged, deployed and successfully tested on CREODIAS
+* Acceptance test executed externally (from dev platform) - all steps via public IP endpoint
 
 ## Processing & Chaining
 
