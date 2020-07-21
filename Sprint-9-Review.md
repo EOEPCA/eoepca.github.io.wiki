@@ -3,8 +3,15 @@
 21st July 2020
 
 ## Sprint #9 Goal
-
 ADES end-to-end stage-in/out and processing with authorised execution, with integration of Calrissian for job execution. Initial baseline version of PDP engine.
+
+## Authorization design
+* Hector ppt slides
+
+## UM notes
+* Add open access case to release 0.2 use case
+
+## PC notes
 
 ## System Release Integration
 * Outstanding problems resolved:
