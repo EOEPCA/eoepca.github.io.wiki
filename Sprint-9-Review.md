@@ -5,13 +5,17 @@
 ## Sprint #9 Goal
 ADES end-to-end stage-in/out and processing with authorised execution, with integration of Calrissian for job execution. Initial baseline version of PDP engine.
 
-## Authorization design
-* Hector ppt slides
+## User Management
 
-## UM notes
-* Add open access case to release 0.2 use case
+* PEP resource registration and path-based resource mapping
+* Initial PDP interactions
+* Authorization design - see [Hector's PPT slides](EOEPCA_Release_0_2_Design_Choices.pdf)
+* NOTE - Add open access case to release 0.2 use case
 
-## PC notes
+## Processing & Chaining
+
+* Calrissian successfully integrated to replace Argo, with data stage-in
+* JWT handling
 
 ## System Release Integration
 * Outstanding problems resolved:
@@ -24,16 +28,6 @@ ADES end-to-end stage-in/out and processing with authorised execution, with inte
 * Release 0.1 tagged, deployed and successfully tested on CREODIAS
 * Acceptance test executed externally (from dev platform) - all steps via public IP endpoint
 
-## Processing & Chaining
-
-* Calrissian successfully integrated to replace Argo, with data stage-in
-* JWT handling
-
-## User Management
-
-* PEP resource registration and path-based resource mapping
-* Initial PDP interactions
-
 ## Release 0.2 Planning
 
 Draft plan for Release 0.2 - https://docs.google.com/document/d/1Dzhf18yx-7L4NEX9Ya3xLqv6GZhcCVS4lPRdr6WkqGw/edit?usp=sharing
@@ -44,4 +38,4 @@ Draft plan for Release 0.2 - https://docs.google.com/document/d/1Dzhf18yx-7L4NEX
 
 ## Sprint #10 Goal
 
-TBD
+Establish the interfaces for the PDP and to design the PEP->ADES policy interface. Conclude the ADES deploy and stage-in/out mechanisms.
