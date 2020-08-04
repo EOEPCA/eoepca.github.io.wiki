@@ -6,10 +6,18 @@
 Establish the interfaces for the PDP and to design the PEP->ADES policy interface. Conclude the ADES deploy and stage-in/out mechanisms.
 
 ## User Management
-* TBD
+* Updates to Master System design doc + PDP design doc
+  * Policy
+  * Interfaces to other (non-UM) components
+* PDP XACML endpoint
+* Policy API endpoint
 
 ## Processing & Chaining
-* TBD
+* Deploy app using catalogue entry
+* Run CWL workflow with Calrissian
+* Stage out the results to Nextcloud and update the Resource Catalogue
+* Use of Postman for pre-canned requests
+  * Create an organisation for EOEPCA - invite members
 
 ## System Integration
 * System READMEs updated for:
