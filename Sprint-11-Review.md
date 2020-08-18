@@ -26,4 +26,5 @@ https://drive.google.com/drive/folders/1rmXam214ahzWaxN_0S7h1hFnnq-NsFxp?usp=sha
 
 ## Sprint #12 Goal
 
-Terradue TBD. Target authorization scenarios for release 0.2.
+* Terradue: TBD
+* Deimos: Target authorization scenarios for release 0.2
