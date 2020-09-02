@@ -1,6 +1,6 @@
 # Sprint #12 Review Notes
 
-1st Sept 2020
+2nd Sept 2020 (one day late)
 
 ## Sprint #12 Goal
 Target authorization scenarios for release 0.2 ADES CWL enhancements with Calrissian.
