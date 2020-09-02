@@ -24,4 +24,6 @@ See https://docs.google.com/document/d/1Dzhf18yx-7L4NEX9Ya3xLqv6GZhcCVS4lPRdr6Wk
 
 ## Sprint #13 Goal
 
-TBD
+* Consolidate functionality for Release 0.2
+* Integrate new components to SYSTEM deployment
+* Improve documentation (components and system).
