@@ -11,7 +11,18 @@ Welcome to EOX team (Resource Management)
 * Improve documentation (components and system).
 
 ## Technical Information Sharing
-* TBD
+
+### UM
+
+Add details of policy language to UM docs.
+
+### Processing
+
+Further discussion needed regarding ADES stage-out -> RM ingestion.
+
+### Resource Management
+
+Add priority stories to backlog and add to sprint #14.
 
 ## Release Schedule and v0.3 Planning
 See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
