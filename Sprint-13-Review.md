@@ -2,7 +2,7 @@
 
 15th Sept 2020
 
-Welcome to EOX team (Resource Management)
+Welcome to EOX/EOfarm team (Resource Management)
 
 ## Sprint #13 Goal
 
