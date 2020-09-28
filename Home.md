@@ -2,7 +2,8 @@ Welcome to the eoepca.github.io wiki!
 
 # Development Sprints
 
-* [Sprint #14 ~ 15th Sept -> 29th Sept 2020]
+* [Sprint #15 ~ 19th Sept -> 13th Oct 2020]
+* [Sprint #14 ~ 15th Sept -> 29th Sept 2020](Sprint-14-Review)
 * [Sprint #13 ~ 1st Sept -> 15th Sept 2020](Sprint-13-Review)
 * [Sprint #12 ~ 18th Aug -> 1st Sept 2020](Sprint-12-Review)
 * [Sprint #11 ~ 4th Aug -> 18th Aug 2020](Sprint-11-Review)
