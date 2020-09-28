@@ -34,4 +34,5 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 
 ## Sprint #15 Goal
 
-* Resolve integration problems
+* Resolve system integration issues, complete acceptance tests with Processing E2E scenarios/patterns (ref. EOEPCA-157)
+* UM: tbd, PC: tbd, RM: tbd
