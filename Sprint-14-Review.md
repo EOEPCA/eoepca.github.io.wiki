@@ -18,11 +18,10 @@ Issues remaining...
 * Processing:
   * Fix processing stage-out
   * Improve the 'kubeconfig' workaround
-    * Default behaviour should be to use the 'local' kubernetes within which the ADES is running
-    * This is accessible from the ADES via http://localhost:8080/ to access the Kubernetes API (by virtual of 'kubeproxy' and default role having admin access)
-  * Refactor kubernetes-yaml as terrafor-tf
+    * It is necessary to copy a kubeconfig file into the pod at runtime
+    * The default behaviour should be to use the 'local' kubernetes within which the ADES is running (this is what the argo solution did). This is accessible from the ADES via http://localhost:8080/ to access the Kubernetes API (by virtual of 'kubeproxy' and default role having admin access)
+  * Refactor kubernetes-yaml as terraform-tf
   * Integrate various processing test scenarios to acceptance test
-
 
 
 ## Release Schedule and v0.3 Planning
