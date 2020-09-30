@@ -2,7 +2,7 @@
 
 29th Sept 2020
 
-## Sprint #13 Goal
+## Sprint #14 Goal
 
 SYSTEM v0.2 integration and acceptance test. Agree release v0.3 scope and start development. Skeleton Resource Management components established in CI pipelines.
 
@@ -25,6 +25,13 @@ Issues remaining...
 ## Acceptance Test Data
 
 Clarified approach to target the initial Resource Management components to support the test data + access required to support the acceptance test scenarios - in particular the processing cases that demonstrate different execution patterns (ref. https://eoepca.atlassian.net/browse/EOEPCA-157).
+
+## Building Block Documentation
+
+Discussion of the documentation required for BBs, including (for each): design, icd, user manual, qualification suite.<br>
+Question: Can a BB wiki (GitHub) be regarded as a User Manual ?
+
+**[ACTION Richard]** Review doc deliverables required of domain experts and advise domain teams accordingly.
 
 ## Release Schedule and v0.3 Planning
 See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
