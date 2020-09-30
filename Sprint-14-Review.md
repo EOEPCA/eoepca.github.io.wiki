@@ -4,7 +4,7 @@
 
 ## Sprint #13 Goal
 
-Complete v0.2 acceptance. Extend user model and federation scenarios. Close the ADES + acceptance scenarios. Complete first building block integration + data sets.
+SYSTEM v0.2 integration and acceptance test. Agree release v0.3 scope and start development. Skeleton Resource Management components established in CI pipelines.
 
 ## System Integration
 
@@ -35,10 +35,9 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 
 ### Container Logging
 
-Agreed that it needs to be improved.
-[ACTION Richard] To explore best practise for container logging in a Kubernetes environment. Start here https://docs.docker.com/config/containers/logging/.
+Agreed that it needs to be improved.<br>
+**[ACTION Richard]** To explore best practise for container logging in a Kubernetes environment. Start here https://docs.docker.com/config/containers/logging/.
 
 ## Sprint #15 Goal
 
-* Resolve system integration issues, complete acceptance tests with Processing E2E scenarios/patterns (ref. EOEPCA-157)
-* UM: tbd, PC: tbd, RM: tbd
+Complete v0.2 acceptance. Extend user model and federation scenarios. Close the ADES + acceptance scenarios. Complete first building block integration + data sets.
