@@ -46,5 +46,7 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 
 ## Sprint #16 Goal
 
-Integrate proc-ades into v0.2 automated deployment and acceptance test.
-TBD
+SYS: Integrate proc-ades into v0.2 automated deployment and acceptance test
+RM: Catalogue and Data Access components ready for system integration with sample Sentinel 2A data (Greece 1 month)
+UM: Federation scenarios and authorisation policies
+P&C: Integrate CWL wrapper and bootstrap resource registration
