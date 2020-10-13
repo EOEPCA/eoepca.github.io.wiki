@@ -46,5 +46,5 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 
 ## Sprint #16 Goal
 
-Complete v0.2 acceptance. Extend user model and federation scenarios. Close the ADES + acceptance scenarios. Complete first building block integration + data sets.
+Integrate proc-ades into v0.2 automated deployment and acceptance test.
 TBD
