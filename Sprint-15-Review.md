@@ -8,15 +8,18 @@ Complete v0.2 acceptance. Extend user model and federation scenarios. Close the 
 
 ## Resource Management
 
-TBD
+Good progress with helm and deployment of services to local minikube.
+Initial access to CREODIAS for data preparation.
 
 ## Processing & Chaining
 
-TBD
+ADES v0.2 is now ready and will be tagged.
+Demonstration of process execution.
 
 ## User Management
 
-TBD
+Planned stories completed.
+Demonstration of API keys and RPT validation logic.
 
 ## System Integration
 
