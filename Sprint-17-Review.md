@@ -20,10 +20,11 @@ TBD
 
 ## System Integration
 
-Remaining workarounds
-* Manual 'opening' of SCIM access in Gluu - is this still needed?
-* Disable 'Client Registration' script in Gluu
-* 'user_name' in JWT
+Workarounds for remaining problems:
+* 'user_name' field in JWTs<br>
+  *Workaround is to edit the client's OpenID configuration in Gluu*
+* System components requiring 'open' SCIM access<br>
+  *Workaround is to manual edit the SCIM policy in Gluu after installation*
 
 ## Release Schedule and v0.3 Planning
 See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
