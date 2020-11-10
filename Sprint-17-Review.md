@@ -44,4 +44,6 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 ## Sprint #18 Goal
 
 Acceptance test and publish v0.2.
+Progress integration of ADES with Resource Management Catalogue and Data Access.
+Simplify deployment and configuration of User Management components.
 
