@@ -20,6 +20,11 @@ TBD
 
 ## SYSTEM
 
+* shared dev deployment on CREODIAS [richard]
+  * dedicated login service deployment on CREODIAS
+* run PEP locally for BB development
+  * extra developer tricks/procedures for working with PEP
+
 ### Design
 
 Specific design dicsussions:
