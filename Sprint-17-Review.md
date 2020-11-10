@@ -18,7 +18,15 @@ TBD
 
 TBD
 
-## System Integration
+## SYSTEM
+
+### Design
+
+Specific design dicsussions:
+* **Resource Ownership** - https://docs.google.com/document/d/1kffKiyR_WRlc_5gHA2B3_xHKP06UMSskz-DLA1pkmkc/edit#
+* **ADES -> Workspace Stage-out Interface** - https://docs.google.com/document/d/15EsLcGscDbvSPu1_QHy9DB3nSmFKf4YZxMFtHNsEQNE/edit?usp=sharing
+
+### Integration
 
 Workarounds for remaining problems:
 * 'user_name' field in JWTs<br>
