@@ -39,6 +39,12 @@ Workarounds for remaining problems:
 * System components requiring 'open' SCIM access<br>
   *Workaround is to manual edit the SCIM policy in Gluu after installation*
 
+### Alternatives to Travis-CI
+
+Travis-CI has been taken over and its free offering is diminished...
+* Consider whether BBs should be able to use what they want, as long as they include in GitHub their build script/config. E.g. if using Jenkins then to share their job config file
+* For 'eoepca' system repository consider migrating to GitHub Actions
+
 ## Release Schedule and v0.3 Planning
 See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
 
