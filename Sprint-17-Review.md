@@ -8,17 +8,31 @@ Complete integration of ADES with PEP for dynamic resources. Prepare for integra
 
 ## User Management
 
-TBD
+The following stories were demonstrated and closed:
+* EOEPCA-165 ~ [USP] T&C Review Section
+* EOEPCA-178 ~ [PEP] Default protection of resources
+* EOEPCA-179 ~ [User Management] Creation of Wikis and ICDs for Building Blocks
+* EOEPCA-187 ~ [PEP] Allow both RPT and ID Token Forwarding
+* EOEPCA-194 ~ [PEP] Usage of relative URLs without proxy prefix
 
 ## Resource Management
 
-TBD
+The following stories were demonstrated and closed:
+* EOEPCA-170 ~ [RM-DAS] Initial setup of Data Access Services & Data Ingestion building blocks
 
 ## Processing & Chaining
 
-TBD
+The following stories were demonstrated and closed:
+* EOEPCA-180 ~ [ADES] Namespace and volumes per job
+* EOEPCA-181 ~ [ADES] Cleaning after job execution + options for workspace save
+* EOEPCA-193 ~ [PDE] Create docker with the Processor Development Environment
 
 ## SYSTEM
+
+The following stories were demonstrated and closed:
+* EOEPCA-167 ~ System v0.2 ADES integration
+
+### Developer support system
 
 * shared dev deployment on CREODIAS [richard]
   * dedicated login service deployment on CREODIAS
@@ -54,7 +68,6 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 
 ## Sprint #18 Goal
 
-Acceptance test and publish v0.2.
-Progress integration of ADES with Resource Management Catalogue and Data Access.
-Simplify deployment and configuration of User Management components.
-
+* Acceptance test and publish v0.2
+* Progress integration of ADES with Resource Management Catalogue and Data Access
+* Simplify deployment and configuration of User Management components, and ensure adequate supporting documentation
