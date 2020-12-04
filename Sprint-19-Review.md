@@ -17,12 +17,12 @@ Integrate ADES with RM Catalogue and Data Access for processing execution. Conso
 The following stories were demonstrated and closed:
 * TBD
 
-## Resource Management
+## Processing & Chaining
 
 The following stories were demonstrated and closed:
 * TBD
 
-## Processing & Chaining
+## Resource Management
 
 The following stories were demonstrated and closed:
 * TBD
