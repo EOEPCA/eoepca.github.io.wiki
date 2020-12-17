@@ -32,5 +32,6 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 ## Sprint #21 Goal
 
 * Focus on delivery of Release v0.3
-* Include RM components into system-level GitOps helm/flux
-* ADES processing execution integrated with RM components
+  * Include RM components into system-level GitOps helm/flux
+  * ADES processing execution integrated with RM components
+* UM: Investigate initial protection of RM components
