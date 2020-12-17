@@ -6,12 +6,12 @@
 
 Consolidate integration of ADES with RM Catalogue and Data Access for processing execution. Complete system-level GitOps-style deployment of helm-based components. Consolidate integration, documentation and system level testing.
 
-## User Management
+## Processing & Chaining
 
 The following stories were demonstrated and closed:
 * TBD
 
-## Processing & Chaining
+## User Management
 
 The following stories were demonstrated and closed:
 * TBD
