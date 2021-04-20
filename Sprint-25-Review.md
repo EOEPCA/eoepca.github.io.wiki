@@ -29,12 +29,12 @@ The following stories were demonstrated and closed:
 * EOEPCA-308	Increase size of nfs storage
 * EOEPCA-311	Use DockerHub credentials in Kubernetes deployment to avoid rate limits
 
+## Release Schedule and v0.3 Planning
+See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
+
 ## Retrospective Outcomes
 
 *See [PDF summary of Retrospective](Sprint-25-Retrospective.pdf)*
-
-## Release Schedule and v0.3 Planning
-See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
 
 ## Sprint #26 Goal
 
