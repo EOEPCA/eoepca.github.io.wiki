@@ -34,12 +34,12 @@ The following stories were demonstrated and closed:
 The following stories were demonstrated and closed:
 * EOEPCA-291	NFS Provisioner deletion behaviour
 
+## Release Schedule and v0.3 Planning
+See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
+
 ## Retrospective Outcomes
 
 *See [PDF summary of Retrospective](Sprint-24-Retrospective.pdf)*
-
-## Release Schedule and v0.3 Planning
-See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
 
 ## Sprint #25 Goal
 
