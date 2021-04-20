@@ -34,9 +34,13 @@ The following stories were demonstrated and closed:
 The following stories were demonstrated and closed:
 * EOEPCA-291	NFS Provisioner deletion behaviour
 
+## Retrospective Outcomes
+
+*See [PDF summary of Retrospective](Sprint-24-Retrospective.pdf)*
+
 ## Release Schedule and v0.3 Planning
 See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
 
 ## Sprint #25 Goal
 
-Publish release v0.3 Workspace <-> PEP integration Approach for PDE deployment to k8s.
+Publish release v0.3. Workspace <-> PEP integration Approach for PDE deployment to k8s.
