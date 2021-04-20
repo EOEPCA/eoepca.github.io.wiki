@@ -45,4 +45,5 @@ See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NI
 
 ## Sprint #20 Goal
 
-* Integrate ADES with RM Catalogue and Data Access for processing execution. Consolidate deployment of UM components with helm.
+* Consolidate integration of ADES with RM Catalogue and Data Access for processing execution. Complete system-level GitOps-style deployment of helm-based components. Consolidate integration, documentation and system level testing.
+
