@@ -10,6 +10,7 @@ Publish v0.3. Define approach for protection of data access.
 
 The following stories were demonstrated and closed:
 * EOEPCA-297	[UM] Fine-tuning of timeouts, readiness probes and default HW resource allocation
+* EOEPCA-316	Logging of Platform usage based on Login Service, PEP and PDP Events
 
 ## Resource Management
 
@@ -20,7 +21,7 @@ The following stories were demonstrated and closed:
 ## Processing & Chaining
 
 The following stories were demonstrated and closed:
-* EOEPCA-316	Logging of Platform usage based on Login Service, PEP and PDP Events
+* none
 
 ## SYSTEM
 
