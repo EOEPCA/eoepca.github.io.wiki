@@ -15,27 +15,34 @@ Integrate ADES with RM Catalogue and Data Access for processing execution. Conso
 ## User Management
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-203	[PEP] Separation of Proxy and Resource Management concerns
+* EOEPCA-205	[PEP] Create Swagger Endpoint for Resource Protection API
+* EOEPCA-209	[PDP] Implementation of Helm Charts
+* EOEPCA-210	[PEP] Implementation of Helm Charts
+* EOEPCA-211	[User Profile] Implementation of Helm Charts
+* EOEPCA-214	[PEP] Add Usage of Persistence Volumes
 
 ## Processing & Chaining
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-183	[ADES] Job Submission mode according to OGC API Processes 1.0-draft.4
+* EOEPCA-196	[ADES] Expose logs from docker container
 
 ## Resource Management
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-229	[RM-RC] Improve OpenSearch support in Resource Catalogue
 
 ## SYSTEM
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-150	Investigate use of Helm
+* EOEPCA-216	Migrate Travis -> GitHub Actions for eoepca test automation
+* EOEPCA-231	Investigate workaround for DockerHub usage limits
 
 ## Release Schedule and v0.3 Planning
 See https://docs.google.com/document/d/1x378-wmPuLPtqJadD2BqVY7USOQjkVohxgP6O5NITpU/edit?usp=sharing.
 
 ## Sprint #20 Goal
 
-* Consolidate integration of ADES with RM Catalogue and Data Access for processing execution.
-* Complete system-level GitOps-style deployment of helm-based components.
+* Integrate ADES with RM Catalogue and Data Access for processing execution. Consolidate deployment of UM components with helm.
