@@ -6,6 +6,20 @@
 
 Feature completion for v1.0.
 
+## NOTES
+
+GitHub top level permissions
+
+PDE umbrella readme
+
+STAC:
+* RM define roadmap + estimates
+* meeting - with operators to discuss - what do we want to use it for? - which parts?
+* can also be used to record 'jobs' and their links to the products -> reproducibility
+
+
+
+
 ## User Management
 
 The following stories were demonstrated and closed:
