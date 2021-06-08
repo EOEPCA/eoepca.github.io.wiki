@@ -22,22 +22,28 @@ Feature completion for v1.0.
 ## User Management
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-332 ~ [Login Service] Dynamic Registration of clients with Software Statements
 
 ## Resource Management
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-342 ~ Prepare Resource Management aspects of public demonstration
+* EOEPCA-377 ~ [RM-RC] Support un-registration of resources from Resource Catalogue
+* EOEPCA-378 ~ [RM-DA] Support un-registration of resources from Data Access
+* EOEPCA-379 ~ [RM-RC] Providing HTTP access to the application packages
 
 ## Processing & Chaining
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-341 ~ Prepare Processing aspects of public demonstration
+* EOEPCA-380 ~ [PDE] contextualize environment and tools using the workspace
+* EOEPCA-382 ~ [PDE] Enhancements for v1.0
+* EOEPCA-384 ~ ADES workspace prefix
 
 ## SYSTEM
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-289 ~ Prepare demo cluster
 
 ## Release Roadmap
 
