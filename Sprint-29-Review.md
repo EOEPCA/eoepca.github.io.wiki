@@ -31,7 +31,7 @@ The following stories were demonstrated and closed:
 
 ## Release Roadmap
 
-https://docs.google.com/spreadsheets/d/1A5CPvH18F5TSQ3dEgkbiAhTUU6-WpdQY9EJ41nRmEro/edit?usp=sharing
+See spreadsheet in team share Google Drive.
 
 
 ## Sprint #30 Goal
