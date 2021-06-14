@@ -2,8 +2,8 @@ Welcome to the eoepca.github.io wiki!
 
 # Development Sprints
 
-* [Sprint #31 ~ 25th May -> 15th June 2021](Sprint-31-Review)
-* [Sprint #30 ~ 11th May -> 25th May 2021](Sprint-30-Review)
+* [Sprint #31 ~ 1st June -> 15th June 2021](Sprint-31-Review)
+* [Sprint #30 ~ 11th May -> 1st June 2021](Sprint-30-Review)
 * [Sprint #29 ~ 27th Apr -> 11th May 2021](Sprint-29-Review)
 * [Sprint #28 ~ 13th Apr -> 27th Apr 2021](Sprint-28-Review)
 * [Sprint #27 ~ 23rd Mar -> 13th Apr 2021](Sprint-27-Review)
