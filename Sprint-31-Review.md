@@ -10,9 +10,6 @@ Feature completion for v1.0 Refine release and deployment processes.
 
 TBD
 
-## STAC Discussion
-
-TBD
 
 ## User Management
 
