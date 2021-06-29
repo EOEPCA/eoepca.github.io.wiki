@@ -10,29 +10,25 @@
 * Resolve PEP issues
 * Prepare for release v1.0
 
-## NOTES
-
-TBD
-
 ## User Management
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-409 ~ [PEP] Default resources not registering default policies with the PDP
 
 ## Resource Management
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-410 ~ [RM] Workspace protection definition
 
 ## Processing & Chaining
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-404 ~ [ADES] Ades should use the S3 endpoint provided by RM Workspace API
 
 ## SYSTEM
 
 The following stories were demonstrated and closed:
-* TBD
+* EOEPCA-387 ~ Reorganisation of 'develop' and 'demo' clusters
 
 ## Sprint #33 Goal
 
