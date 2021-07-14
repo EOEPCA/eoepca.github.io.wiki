@@ -22,7 +22,7 @@ The following stories were demonstrated and closed:
 ## Processing & Chaining
 
 The following stories were demonstrated and closed:
-* EOEPCA-422 *	[ADES] Update the conda dependencies management to use micromamba
+* EOEPCA-422	[ADES] Update the conda dependencies management to use micromamba
 
 ## SYSTEM
 
